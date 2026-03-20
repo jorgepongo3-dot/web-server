@@ -4,7 +4,7 @@
   "description": "creacion de un servidor que proporciona una web usando express",
   "license": "ISC",
   "author": "jorge dev",
-  "type": "commonjs",
+  "type": "module",
   "main": "app.js",
   "scripts": {
     "dev": "nodemon src/app.js",
